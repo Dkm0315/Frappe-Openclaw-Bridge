@@ -1,0 +1,133 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2026-04-19 00:00:00.000000",
+ "doctype": "DocType",
+ "document_type": "Setup",
+ "engine": "InnoDB",
+ "field_order": [
+  "site_name",
+  "access_channel",
+  "provider_type",
+  "external_sender_id",
+  "external_sender_username",
+  "frappe_user",
+  "status",
+  "default_mode",
+  "oauth_access_token",
+  "oauth_token_expires_on",
+  "last_authenticated_on",
+  "paired_via_session",
+  "metadata_json"
+ ],
+ "fields": [
+  {
+   "fieldname": "site_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Site Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "access_channel",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Access Channel",
+   "options": "Access Channel",
+   "reqd": 1
+  },
+  {
+   "fieldname": "provider_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Provider Type",
+   "options": "telegram\ndiscord\nslack\nwhatsapp",
+   "reqd": 1
+  },
+  {
+   "fieldname": "external_sender_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "External Sender ID"
+  },
+  {
+   "fieldname": "external_sender_username",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "External Sender Username"
+  },
+  {
+   "fieldname": "frappe_user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Frappe User",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "default": "active",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "active\npending\nrevoked"
+  },
+  {
+   "default": "basic_user",
+   "fieldname": "default_mode",
+   "fieldtype": "Select",
+   "label": "Default Mode",
+   "options": "basic_user\nsub_admin\nadmin\ndev"
+  },
+  {
+   "fieldname": "oauth_access_token",
+   "fieldtype": "Password",
+   "label": "OAuth Access Token"
+  },
+  {
+   "fieldname": "oauth_token_expires_on",
+   "fieldtype": "Datetime",
+   "label": "OAuth Token Expires On"
+  },
+  {
+   "fieldname": "last_authenticated_on",
+   "fieldtype": "Datetime",
+   "label": "Last Authenticated On"
+  },
+  {
+   "fieldname": "paired_via_session",
+   "fieldtype": "Link",
+   "label": "Paired Via Session",
+   "options": "Pairing Session"
+  },
+  {
+   "fieldname": "metadata_json",
+   "fieldtype": "Code",
+   "label": "Metadata JSON",
+   "options": "JSON"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-19 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Openclaw Integration",
+ "name": "Identity Link",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

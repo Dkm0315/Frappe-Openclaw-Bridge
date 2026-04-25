@@ -1,0 +1,133 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2026-04-19 00:00:00.000000",
+ "doctype": "DocType",
+ "document_type": "Transaction",
+ "engine": "InnoDB",
+ "field_order": [
+  "site_name",
+  "action_proposal",
+  "actor_user",
+  "access_channel",
+  "identity_link",
+  "session_key",
+  "requested_mode",
+  "action_name",
+  "response_status",
+  "request_payload",
+  "response_payload",
+  "error_message",
+  "correlation_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "site_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Site Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "action_proposal",
+   "fieldtype": "Link",
+   "label": "Action Proposal",
+   "options": "Action Proposal"
+  },
+  {
+   "fieldname": "actor_user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Actor User",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "access_channel",
+   "fieldtype": "Link",
+   "label": "Access Channel",
+   "options": "Access Channel",
+   "reqd": 1
+  },
+  {
+   "fieldname": "identity_link",
+   "fieldtype": "Link",
+   "label": "Identity Link",
+   "options": "Identity Link",
+   "reqd": 1
+  },
+  {
+   "fieldname": "session_key",
+   "fieldtype": "Data",
+   "label": "Session Key"
+  },
+  {
+   "default": "basic_user",
+   "fieldname": "requested_mode",
+   "fieldtype": "Select",
+   "label": "Requested Mode",
+   "options": "basic_user\nsub_admin\nadmin\ndev"
+  },
+  {
+   "fieldname": "action_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Action Name",
+   "reqd": 1
+  },
+  {
+   "default": "completed",
+   "fieldname": "response_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Response Status",
+   "options": "completed\ndenied\napproval_required\nclarification_required"
+  },
+  {
+   "fieldname": "request_payload",
+   "fieldtype": "Code",
+   "label": "Request Payload",
+   "options": "JSON"
+  },
+  {
+   "fieldname": "response_payload",
+   "fieldtype": "Code",
+   "label": "Response Payload",
+   "options": "JSON"
+  },
+  {
+   "fieldname": "error_message",
+   "fieldtype": "Small Text",
+   "label": "Error Message"
+  },
+  {
+   "fieldname": "correlation_id",
+   "fieldtype": "Data",
+   "label": "Correlation ID"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-19 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Openclaw Integration",
+ "name": "Action Execution Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

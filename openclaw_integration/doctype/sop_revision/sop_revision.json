@@ -1,0 +1,107 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2026-04-19 00:00:00.000000",
+ "doctype": "DocType",
+ "document_type": "Transaction",
+ "engine": "InnoDB",
+ "field_order": [
+  "sop_profile",
+  "revision_label",
+  "status",
+  "source_attachment",
+  "raw_sop_content",
+  "extracted_summary",
+  "approved_by",
+  "approved_on",
+  "supersedes_revision",
+  "revision_metadata"
+ ],
+ "fields": [
+  {
+   "fieldname": "sop_profile",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "SOP Profile",
+   "options": "SOP Profile",
+   "reqd": 1
+  },
+  {
+   "fieldname": "revision_label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Revision Label",
+   "reqd": 1
+  },
+  {
+   "default": "draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "draft\napproved\narchived"
+  },
+  {
+   "fieldname": "source_attachment",
+   "fieldtype": "Attach",
+   "label": "Source Attachment"
+  },
+  {
+   "fieldname": "raw_sop_content",
+   "fieldtype": "Long Text",
+   "label": "Raw SOP Content"
+  },
+  {
+   "fieldname": "extracted_summary",
+   "fieldtype": "Long Text",
+   "label": "Extracted Summary"
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Link",
+   "label": "Approved By",
+   "options": "User"
+  },
+  {
+   "fieldname": "approved_on",
+   "fieldtype": "Datetime",
+   "label": "Approved On"
+  },
+  {
+   "fieldname": "supersedes_revision",
+   "fieldtype": "Link",
+   "label": "Supersedes Revision",
+   "options": "SOP Revision"
+  },
+  {
+   "fieldname": "revision_metadata",
+   "fieldtype": "Code",
+   "label": "Revision Metadata",
+   "options": "JSON"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-19 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Openclaw Integration",
+ "name": "SOP Revision",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

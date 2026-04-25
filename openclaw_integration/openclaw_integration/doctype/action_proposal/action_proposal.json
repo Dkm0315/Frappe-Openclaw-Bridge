@@ -1,0 +1,139 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2026-04-19 00:00:00.000000",
+ "doctype": "DocType",
+ "document_type": "Transaction",
+ "engine": "InnoDB",
+ "field_order": [
+  "requested_by",
+  "access_channel",
+  "identity_link",
+  "session_key",
+  "requested_mode",
+  "action_name",
+  "artifact_type",
+  "risk_level",
+  "status",
+  "summary",
+  "request_payload",
+  "execution_result",
+  "correlation_id",
+  "approval_notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "requested_by",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Requested By",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "access_channel",
+   "fieldtype": "Link",
+   "label": "Access Channel",
+   "options": "Access Channel",
+   "reqd": 1
+  },
+  {
+   "fieldname": "identity_link",
+   "fieldtype": "Link",
+   "label": "Identity Link",
+   "options": "Identity Link",
+   "reqd": 1
+  },
+  {
+   "fieldname": "session_key",
+   "fieldtype": "Data",
+   "label": "Session Key"
+  },
+  {
+   "default": "normal_user",
+   "fieldname": "requested_mode",
+   "fieldtype": "Select",
+   "label": "Requested Mode",
+   "options": "normal_user\nmanager\nmaintainer\ndev"
+  },
+  {
+   "fieldname": "action_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Action Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "artifact_type",
+   "fieldtype": "Data",
+   "label": "Artifact Type"
+  },
+  {
+   "default": "low",
+   "fieldname": "risk_level",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Risk Level",
+   "options": "low\nhigh"
+  },
+  {
+   "default": "draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "draft\nready_for_confirmation\napproval_required\napproved\nrejected\napplied\nfailed"
+  },
+  {
+   "fieldname": "summary",
+   "fieldtype": "Small Text",
+   "label": "Summary"
+  },
+  {
+   "fieldname": "request_payload",
+   "fieldtype": "Code",
+   "label": "Request Payload",
+   "options": "JSON"
+  },
+  {
+   "fieldname": "execution_result",
+   "fieldtype": "Code",
+   "label": "Execution Result",
+   "options": "JSON"
+  },
+  {
+   "fieldname": "correlation_id",
+   "fieldtype": "Data",
+   "label": "Correlation ID"
+  },
+  {
+   "fieldname": "approval_notes",
+   "fieldtype": "Small Text",
+   "label": "Approval Notes"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-19 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Openclaw Integration",
+ "name": "Action Proposal",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

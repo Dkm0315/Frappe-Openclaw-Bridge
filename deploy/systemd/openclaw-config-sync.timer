@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh OpenClaw config from Frappe every minute
+
+[Timer]
+OnBootSec=30
+OnUnitActiveSec=60
+Unit=openclaw-config-sync.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,13 @@
+[Unit]
+Description=OpenClaw Config Sync from Frappe
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/openclaw/openclaw.env
+WorkingDirectory=/opt/openclaw-integration
+ExecStart=/usr/bin/env bash -lc 'python3 -m openclaw_integration.bot_runtime'
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,87 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:mode_key",
+ "creation": "2026-04-19 00:00:00.000000",
+ "doctype": "DocType",
+ "document_type": "Setup",
+ "engine": "InnoDB",
+ "field_order": [
+  "mode_key",
+  "enabled",
+  "description",
+  "allowed_roles",
+  "allowed_low_risk_actions",
+  "approval_required_artifacts",
+  "blocked_actions"
+ ],
+ "fields": [
+  {
+   "fieldname": "mode_key",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Mode Key",
+   "options": "normal_user\nmanager\nmaintainer\ndev",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "allowed_roles",
+   "fieldtype": "Small Text",
+   "label": "Allowed Roles"
+  },
+  {
+   "fieldname": "allowed_low_risk_actions",
+   "fieldtype": "Code",
+   "label": "Allowed Low Risk Actions",
+   "options": "JSON"
+  },
+  {
+   "fieldname": "approval_required_artifacts",
+   "fieldtype": "Code",
+   "label": "Approval Required Artifacts",
+   "options": "JSON"
+  },
+  {
+   "fieldname": "blocked_actions",
+   "fieldtype": "Code",
+   "label": "Blocked Actions",
+   "options": "JSON"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-19 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Openclaw Integration",
+ "name": "Mode Policy Bundle",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

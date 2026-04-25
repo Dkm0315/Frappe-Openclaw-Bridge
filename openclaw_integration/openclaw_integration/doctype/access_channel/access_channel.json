@@ -1,0 +1,131 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:channel_name",
+ "creation": "2026-04-19 00:00:00.000000",
+ "doctype": "DocType",
+ "document_type": "Setup",
+ "engine": "InnoDB",
+ "field_order": [
+  "channel_name",
+  "provider_type",
+  "enabled",
+  "pairing_policy",
+  "dm_scope",
+  "route_key",
+  "bot_identifier",
+  "bot_token",
+  "provider_runtime_config",
+  "mode_policy_bundle",
+  "sync_status",
+  "last_synced_on",
+  "last_sync_error"
+ ],
+ "fields": [
+  {
+   "fieldname": "channel_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Channel Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "provider_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Provider Type",
+   "options": "telegram\ndiscord\nslack\nwhatsapp",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enabled"
+  },
+  {
+   "default": "pairing",
+   "fieldname": "pairing_policy",
+   "fieldtype": "Select",
+   "label": "Pairing Policy",
+   "options": "pairing\nallowlist\nopen\ndisabled"
+  },
+  {
+   "default": "per-channel-peer",
+   "fieldname": "dm_scope",
+   "fieldtype": "Select",
+   "label": "DM Scope",
+   "options": "main\nper-peer\nper-channel-peer\nper-account-channel-peer"
+  },
+  {
+   "fieldname": "route_key",
+   "fieldtype": "Data",
+   "label": "Route Key"
+  },
+  {
+   "fieldname": "bot_identifier",
+   "fieldtype": "Data",
+   "label": "Bot Identifier"
+  },
+  {
+   "fieldname": "bot_token",
+   "fieldtype": "Password",
+   "label": "Bot Token"
+  },
+  {
+   "fieldname": "provider_runtime_config",
+   "fieldtype": "Code",
+   "label": "Provider Runtime Config",
+   "options": "JSON"
+  },
+  {
+   "fieldname": "mode_policy_bundle",
+   "fieldtype": "Link",
+   "label": "Mode Policy Bundle",
+   "options": "Mode Policy Bundle"
+  },
+  {
+   "default": "pending",
+   "fieldname": "sync_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Sync Status",
+   "options": "pending\nsynced\ndisabled\nerror"
+  },
+  {
+   "fieldname": "last_synced_on",
+   "fieldtype": "Datetime",
+   "label": "Last Synced On"
+  },
+  {
+   "fieldname": "last_sync_error",
+   "fieldtype": "Small Text",
+   "label": "Last Sync Error"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-19 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Openclaw Integration",
+ "name": "Access Channel",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

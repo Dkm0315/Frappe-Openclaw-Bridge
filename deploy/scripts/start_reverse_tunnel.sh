@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+REMOTE_BIND="${OPENCLAW_TUNNEL_REMOTE_BIND:-127.0.0.1}"
+REMOTE_PORT="${OPENCLAW_TUNNEL_REMOTE_PORT:-18005}"
+LOCAL_HOST="${OPENCLAW_TUNNEL_LOCAL_HOST:-127.0.0.1}"
+LOCAL_PORT="${OPENCLAW_TUNNEL_LOCAL_PORT:-8005}"
+SSH_TARGET="${OPENCLAW_TUNNEL_SSH_TARGET:-Frappe-2}"
+
+exec ssh \
+  -NT \
+  -o ExitOnForwardFailure=yes \
+  -o ServerAliveInterval=30 \
+  -o ServerAliveCountMax=3 \
+  -R "${REMOTE_BIND}:${REMOTE_PORT}:${LOCAL_HOST}:${LOCAL_PORT}" \
+  "${SSH_TARGET}"

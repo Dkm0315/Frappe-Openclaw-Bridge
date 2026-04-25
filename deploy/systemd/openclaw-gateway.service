@@ -1,0 +1,13 @@
+[Unit]
+Description=OpenClaw Gateway
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+EnvironmentFile=/etc/openclaw/openclaw.env
+ExecStart=/usr/bin/env bash -lc 'openclaw gateway --port ${OPENCLAW_GATEWAY_PORT:-18789}'
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

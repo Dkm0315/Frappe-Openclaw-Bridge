@@ -1,7 +1,7 @@
 app_name = "openclaw_integration"
-app_title = "Openclaw Integration"
-app_publisher = "dhairya"
-app_description = "integration of frappe with Openclaw"
+app_title = "OpenClaw Integration"
+app_publisher = "Dhairya"
+app_description = "Frappe control plane for OpenClaw channel federation and policy enforcement."
 app_email = "dhairya15marwaha@gmail.com"
 app_license = "mit"
 
@@ -43,7 +43,7 @@ app_license = "mit"
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
+doctype_js = {"Access Channel": "public/js/access_channel.js"}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
@@ -83,7 +83,7 @@ app_license = "mit"
 # ------------
 
 # before_install = "openclaw_integration.install.before_install"
-# after_install = "openclaw_integration.install.after_install"
+after_install = "openclaw_integration.install.after_install"
 
 # Uninstallation
 # ------------
@@ -148,23 +148,14 @@ app_license = "mit"
 # Scheduled Tasks
 # ---------------
 
-# scheduler_events = {
-# 	"all": [
-# 		"openclaw_integration.tasks.all"
-# 	],
-# 	"daily": [
-# 		"openclaw_integration.tasks.daily"
-# 	],
-# 	"hourly": [
-# 		"openclaw_integration.tasks.hourly"
-# 	],
-# 	"weekly": [
-# 		"openclaw_integration.tasks.weekly"
-# 	],
-# 	"monthly": [
-# 		"openclaw_integration.tasks.monthly"
-# 	],
-# }
+scheduler_events = {
+	"hourly": [
+		"openclaw_integration.services.runtime.expire_stale_pairing_sessions",
+	],
+	"daily": [
+		"openclaw_integration.services.discovery.refresh_daily_discovery_snapshot",
+	],
+}
 
 # Testing
 # -------
@@ -246,4 +237,3 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
-

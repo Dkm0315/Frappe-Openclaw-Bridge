@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>ai.openclaw.frappe-reverse-tunnel</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Users/pavankumarmarwaha/Documents/frappe-bench4/apps/openclaw_integration/deploy/scripts/start_reverse_tunnel.sh</string>
+	</array>
+	<key>KeepAlive</key>
+	<true/>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardOutPath</key>
+	<string>/tmp/openclaw-frappe-tunnel.out</string>
+	<key>StandardErrorPath</key>
+	<string>/tmp/openclaw-frappe-tunnel.err</string>
+</dict>
+</plist>

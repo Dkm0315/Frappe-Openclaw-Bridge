@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:runtime_name",
+ "creation": "2026-04-19 00:00:00.000000",
+ "doctype": "DocType",
+ "document_type": "Setup",
+ "engine": "InnoDB",
+ "field_order": [
+  "runtime_name",
+  "runtime_type",
+  "enabled",
+  "status",
+  "runtime_host",
+  "reverse_tunnel_target",
+  "last_config_pull_on",
+  "last_heartbeat_on",
+  "last_seen_frappe_url",
+  "details_json",
+  "last_error"
+ ],
+ "fields": [
+  {
+   "fieldname": "runtime_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Runtime Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "openclaw_gateway",
+   "fieldname": "runtime_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Runtime Type",
+   "options": "openclaw_gateway\nconfig_sync_daemon\nreverse_tunnel"
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "default": "degraded",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "starting\nhealthy\ndegraded\nstopped\nerror"
+  },
+  {
+   "fieldname": "runtime_host",
+   "fieldtype": "Data",
+   "label": "Runtime Host"
+  },
+  {
+   "fieldname": "reverse_tunnel_target",
+   "fieldtype": "Data",
+   "label": "Reverse Tunnel Target"
+  },
+  {
+   "fieldname": "last_config_pull_on",
+   "fieldtype": "Datetime",
+   "label": "Last Config Pull On"
+  },
+  {
+   "fieldname": "last_heartbeat_on",
+   "fieldtype": "Datetime",
+   "label": "Last Heartbeat On"
+  },
+  {
+   "fieldname": "last_seen_frappe_url",
+   "fieldtype": "Data",
+   "label": "Last Seen Frappe URL"
+  },
+  {
+   "fieldname": "details_json",
+   "fieldtype": "Code",
+   "label": "Details JSON",
+   "options": "JSON"
+  },
+  {
+   "fieldname": "last_error",
+   "fieldtype": "Small Text",
+   "label": "Last Error"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-19 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Openclaw Integration",
+ "name": "Runtime Sync State",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
